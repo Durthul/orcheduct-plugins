@@ -1,0 +1,20 @@
+{
+  "name": "orcheduct-repo",
+  "interface": {
+    "displayName": "Orcheduct plugins"
+  },
+  "plugins": [
+    {
+      "name": "orcheduct-connect",
+      "source": {
+        "source": "local",
+        "path": "./plugins/orcheduct-connect"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

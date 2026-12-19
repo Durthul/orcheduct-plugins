@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "orcheduct-connect",
+  "version": "0.1.0",
+  "description": "Connect approved Orcheduct workspaces, resources, files and jobs through governed MCP operations.",
+  "author": {
+    "name": "Orcheduct",
+    "url": "https://orcheduct.com"
+  },
+  "homepage": "https://orcheduct.com",
+  "repository": "https://github.com/Durthul/orcheduct-plugins",
+  "keywords": [
+    "orcheduct",
+    "connect",
+    "mcp",
+    "governed-execution"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Orcheduct Connect",
+        "shortDescription": "Governed Orcheduct workspaces through MCP",
+        "longDescription": "Discover approved Orcheduct contexts, inspect governed resources, read files and request approved operations. OAuth scopes, tenant policy and approval gates remain enforced by Orcheduct.",
+        "developerName": "Orcheduct",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://orcheduct.com",
+        "defaultPrompt": [
+          "List my available Orcheduct contexts.",
+          "Read a file from an approved Orcheduct context.",
+          "Show the status of an Orcheduct job."
+        ],
+        "brandColor": "#1F2937"
+      }
+    }
+  }
+}

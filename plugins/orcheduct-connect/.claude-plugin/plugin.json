@@ -1,0 +1,12 @@
+{
+  "name": "orcheduct-connect",
+  "version": "0.1.0",
+  "description": "Connect approved Orcheduct workspaces, resources, files and jobs through governed MCP operations.",
+  "author": {
+    "name": "Orcheduct",
+    "url": "https://orcheduct.com"
+  },
+  "homepage": "https://orcheduct.com",
+  "repository": "https://github.com/Durthul/orcheduct-plugins",
+  "keywords": ["orcheduct", "connect", "mcp", "governed-execution"]
+}

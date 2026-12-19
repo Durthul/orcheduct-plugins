@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.orcheduct/connect",
+  "title": "Orcheduct Connect",
+  "description": "Governed Orcheduct workspaces, files and jobs through OAuth-scoped, approval-gated MCP tools.",
+  "version": "0.1.0",
+  "websiteUrl": "https://orcheduct.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://orcheduct.com/api/mcp"
+    }
+  ]
+}

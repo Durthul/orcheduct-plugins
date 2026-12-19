@@ -1,0 +1,15 @@
+{
+  "name": "orcheduct",
+  "owner": {
+    "name": "Orcheduct",
+    "url": "https://orcheduct.com"
+  },
+  "plugins": [
+    {
+      "name": "orcheduct-connect",
+      "description": "Governed Orcheduct workspaces, files and jobs through OAuth-scoped, approval-gated MCP tools.",
+      "source": "./plugins/orcheduct-connect",
+      "category": "development"
+    }
+  ]
+}

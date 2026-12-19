@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "orcheduct": {
+      "type": "http",
+      "url": "https://orcheduct.com/api/mcp"
+    }
+  }
+}
